@@ -1,0 +1,24 @@
+Subject: Bienvenue sur MailBox Server !
+From: admin@stri.fr
+To: papou@stri.fr
+Date: Wed, 10 Dec 2025 14:49:01 +0100
+
+Bonjour Papou,
+
+Bienvenue sur le serveur de messagerie MailBox !
+
+Votre boîte mail a été créée avec succès.
+Vous pouvez maintenant :
+- Envoyer des emails avec SMTP (port 2525)
+- Consulter vos emails avec POP3 (port 1110)
+
+Identifiants :
+- Adresse : papou@stri.fr
+- Mot de passe : password
+
+Pour tester :
+  python tests/test_smtp_interactive.py
+  python tests/test_pop3_interactive.py
+
+Cordialement,
+L'équipe MailBox Server

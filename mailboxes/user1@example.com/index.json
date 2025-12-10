@@ -1,0 +1,13 @@
+{
+  "mailbox": "user1@example.com",
+  "total_emails": 1,
+  "emails": [
+    {
+      "filename": "email_20251210_143802_119054.eml",
+      "sender": "<sender@example.com>",
+      "subject": "Message pour plusieurs utilisateurs",
+      "date": "2025-12-10T14:38:02.118225",
+      "size": 125
+    }
+  ]
+}

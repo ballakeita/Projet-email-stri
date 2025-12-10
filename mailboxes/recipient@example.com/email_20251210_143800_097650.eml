@@ -1,0 +1,7 @@
+Subject: Test Email
+From: sender@example.com
+To: recipient@example.com
+Date: Tue, 10 Dec 2025 14:30:00 +0100
+Ceci est un email de test envoyé depuis le script de test.
+Cordialement,
+Le testeur automatique

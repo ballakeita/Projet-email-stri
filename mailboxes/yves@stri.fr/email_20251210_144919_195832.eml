@@ -1,0 +1,12 @@
+Subject: Question sur le projet SMTP
+From: papou@stri.fr
+To: yves@stri.fr
+Date: Wed, 10 Dec 2025 12:49:19 +0100
+
+Salut Yves,
+
+J'ai une question concernant l'implémentation du protocole SMTP.
+Comment gères-tu la commande DATA avec plusieurs destinataires ?
+
+Merci,
+Papou

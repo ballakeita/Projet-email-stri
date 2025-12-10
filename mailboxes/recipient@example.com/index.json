@@ -1,0 +1,13 @@
+{
+  "mailbox": "recipient@example.com",
+  "total_emails": 1,
+  "emails": [
+    {
+      "filename": "email_20251210_143800_097650.eml",
+      "sender": "<sender@example.com>",
+      "subject": "Test Email",
+      "date": "2025-12-10T14:38:00.096910",
+      "size": 205
+    }
+  ]
+}

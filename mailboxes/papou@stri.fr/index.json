@@ -1,0 +1,34 @@
+{
+  "mailbox": "papou@stri.fr",
+  "total_emails": 4,
+  "emails": [
+    {
+      "filename": "email_20251210_144901_201944.eml",
+      "sender": "admin@stri.fr",
+      "subject": "Bienvenue sur MailBox Server !",
+      "date": "2025-12-10T14:49:01.201585",
+      "size": 546
+    },
+    {
+      "filename": "email_20251210_144919_203081.eml",
+      "sender": "aminata@stri.fr",
+      "subject": "Réunion demain 10h",
+      "date": "2025-12-10T14:49:19.202856",
+      "size": 376
+    },
+    {
+      "filename": "email_20251210_144919_219202.eml",
+      "sender": "salia@stri.fr",
+      "subject": "Re: Question sur le projet SMTP",
+      "date": "2025-12-10T14:49:19.218793",
+      "size": 307
+    },
+    {
+      "filename": "email_20251210_144919_224436.eml",
+      "sender": "abdel@stri.fr",
+      "subject": "Tests POP3 réussis !",
+      "date": "2025-12-10T14:49:19.224195",
+      "size": 261
+    }
+  ]
+}

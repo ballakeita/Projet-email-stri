@@ -1,0 +1,13 @@
+{
+  "mailbox": "4",
+  "total_emails": 1,
+  "emails": [
+    {
+      "filename": "email_20251210_145348_122273.eml",
+      "sender": "<papou@stri.fr>",
+      "subject": "Test number 1",
+      "date": "2025-12-10T14:53:48.120946",
+      "size": 143
+    }
+  ]
+}

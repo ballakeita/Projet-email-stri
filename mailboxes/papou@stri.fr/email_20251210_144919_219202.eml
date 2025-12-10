@@ -1,0 +1,13 @@
+Subject: Re: Question sur le projet SMTP
+From: salia@stri.fr
+To: papou@stri.fr
+Date: Wed, 10 Dec 2025 14:19:19 +0100
+
+Salut Papou,
+
+J'ai vu ta question à Yves. Je peux t'aider si tu veux.
+Pour les multiples destinataires, il faut bien gérer la liste dans rcpt_to[].
+
+Dis-moi si tu as besoin d'aide.
+
+Salia
